@@ -57,6 +57,20 @@ public class RezervacijaActivity extends AppCompatActivity {
         izbiraDatum = findViewById(R.id.izbira_datum);
         izbiraUra = findViewById(R.id.izbira_ura);
 
+        if (savedInstanceState != null) {
+            leto = savedInstanceState.getInt("leto", -1);
+            mesec = savedInstanceState.getInt("mesec");
+            dan = savedInstanceState.getInt("dan");
+            ura = savedInstanceState.getInt("ura", -1);
+            minuta = savedInstanceState.getInt("minuta");
+            if (leto != -1) {
+                izbiraDatum.setText(getString(R.string.datum, datumBesedilo()));
+            }
+            if (ura != -1) {
+                izbiraUra.setText(getString(R.string.ura, uraBesedilo()));
+            }
+        }
+
         Spinner spinner = findViewById(R.id.spinner_poseg);
         ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(this, R.array.posegi, android.R.layout.simple_spinner_item);
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
@@ -83,6 +97,16 @@ public class RezervacijaActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.gumb_potrdi).setOnClickListener(v -> potrdi());
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putInt("leto", leto);
+        outState.putInt("mesec", mesec);
+        outState.putInt("dan", dan);
+        outState.putInt("ura", ura);
+        outState.putInt("minuta", minuta);
     }
 
     @Override

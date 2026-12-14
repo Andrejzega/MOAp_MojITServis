@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Moj IT servis</string>
+    <string name="glavni_naslov">Rezervacija servisnega termina</string>
+    <string name="glavni_opis">Izberite napravo, ki jo želite prinesti na servis.</string>
+    <string name="naprava_racunalnik">Računalnik</string>
+    <string name="naprava_telefon">Telefon</string>
+    <string name="naprava_tiskalnik">Tiskalnik</string>
+    <string name="opis_racunalnik">Prenosni in namizni računalniki, čiščenje in zamenjava delov.</string>
+    <string name="opis_telefon">Pametni telefoni, menjava zaslona in baterije.</string>
+    <string name="opis_tiskalnik">Tiskalniki in skenerji, zagozdeni papir in povezava.</string>
+    <string name="naslov_rezervacija">Rezervacija: %1$s</string>
+    <string name="razdelek_kontakt">Kontaktni podatki</string>
+    <string name="razdelek_tezava">Težava</string>
+    <string name="razdelek_termin">Termin</string>
+    <string name="razdelek_nacin">Način kontakta</string>
+    <string name="hint_ime">Ime in priimek</string>
+    <string name="hint_eposta">E-pošta</string>
+    <string name="hint_telefon">Telefon</string>
+    <string name="hint_opis">Opis težave</string>
+    <string name="vrsta_posega">Vrsta posega</string>
+    <string-array name="posegi">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+    <string name="izberi_datum">Izberi datum</string>
+    <string name="izberi_uro">Izberi uro</string>
+    <string name="datum">Datum: %1$s</string>
+    <string name="ura">Ura: %1$s</string>
+    <string name="kontakt_eposta">E-pošta</string>
+    <string name="kontakt_klic">Telefonski klic</string>
+    <string name="kontakt_sms">SMS</string>
+    <string name="izbran_kontakt">Način kontakta: %1$s</string>
+    <string name="gumb_potrdi_rezervacijo">Potrdi rezervacijo</string>
+    <string name="napaka_obvezno">Obvezno polje</string>
+    <string name="napaka_eposta">Neveljaven e-poštni naslov</string>
+    <string name="napaka_datum_ura">Izberite datum in uro</string>
+    <string name="napaka_preteklost">Termin ne sme biti v preteklosti</string>
+    <string name="napaka_kontakt">Izberite način kontakta</string>
+    <string name="povzetek_naslov">Povzetek rezervacije</string>
+    <string name="povzetek">Naprava: %1$s\nVrsta posega: %2$s\nIme: %3$s\nDatum: %4$s\nUra: %5$s\nKontakt: %6$s</string>
+    <string name="potrdi">Potrdi</string>
+    <string name="preklici">Prekliči</string>
+    <string name="uspeh">Rezervacija je bila uspešno oddana (demo).</string>
+</resources>

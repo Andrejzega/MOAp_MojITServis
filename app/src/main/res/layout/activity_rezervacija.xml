@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/naslov"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#00796B"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Razdelek"
+            android:text="@string/razdelek_kontakt" />
+
+        <EditText
+            android:id="@+id/vnos_ime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="name"
+            android:hint="@string/hint_ime"
+            android:inputType="textPersonName|textCapWords"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/vnos_eposta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="emailAddress"
+            android:hint="@string/hint_eposta"
+            android:inputType="textEmailAddress"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/vnos_telefon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="phone"
+            android:hint="@string/hint_telefon"
+            android:inputType="phone"
+            android:minHeight="48dp" />
+
+        <TextView
+            style="@style/Razdelek"
+            android:text="@string/razdelek_tezava" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/vrsta_posega" />
+
+        <Spinner
+            android:id="@+id/spinner_poseg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp" />
+
+        <EditText
+            android:id="@+id/vnos_opis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_opis"
+            android:inputType="textCapSentences|textAutoCorrect|textMultiLine"
+            android:minHeight="48dp"
+            android:gravity="top"
+            android:minLines="3" />
+
+        <TextView
+            style="@style/Razdelek"
+            android:text="@string/razdelek_termin" />
+
+        <TextView
+            android:id="@+id/izbira_datum"
+            style="@style/Izbira"
+            android:text="@string/izberi_datum" />
+
+        <TextView
+            android:id="@+id/izbira_ura"
+            style="@style/Izbira"
+            android:text="@string/izberi_uro" />
+
+        <TextView
+            style="@style/Razdelek"
+            android:text="@string/razdelek_nacin" />
+
+        <RadioGroup
+            android:id="@+id/skupina_kontakt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radio_eposta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kontakt_eposta" />
+
+            <RadioButton
+                android:id="@+id/radio_klic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kontakt_klic" />
+
+            <RadioButton
+                android:id="@+id/radio_sms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/kontakt_sms" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/gumb_potrdi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/gumb_potrdi_rezervacijo" />
+    </LinearLayout>
+</ScrollView>

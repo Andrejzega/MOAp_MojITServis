@@ -5,7 +5,7 @@
         <item name="colorOnPrimary">#FFFFFF</item>
         <item name="colorPrimaryContainer">#B2DFDB</item>
         <item name="colorOnPrimaryContainer">#00201C</item>
-        <item name="colorSecondary">#F57C00</item>
+        <item name="colorSecondary">#26A69A</item>
     </style>
 
     <style name="Theme.MojITServis" parent="Base.Theme.MojITServis" />
